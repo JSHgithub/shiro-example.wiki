@@ -1,5 +1,3 @@
-# shiro-example
-
 ## shiro 是什么?
 
 - 简单、轻量的 Java 安全框架
