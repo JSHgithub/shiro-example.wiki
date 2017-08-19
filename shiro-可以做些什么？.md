@@ -1,5 +1,3 @@
-## shiro 可以做些什么？
-
 ![shiro](http://dl2.iteye.com/upload/attachment/0093/9788/d59f6d02-1f45-3285-8983-4ea5f18111d5.png)
 
 - Authentication：身份认证/登录
